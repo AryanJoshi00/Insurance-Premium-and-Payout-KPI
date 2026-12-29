@@ -38,3 +38,7 @@ Power BI Desktop, Microsoft Excel
 ## Preview
 
 ![Dashboard](Dashboard.png)
+
+## Credit
+
+Built while learning Power BI data modeling, DAX and dashboard design from [Paramesh Mandapaka's Insurance Premium & Payout Power BI Project](https://github.com/Paramesh-Mandapaka/Insurance-Premium-Payout-Power-BI-Project) on YouTube. The practice dataset in this repo is synthesized/sample data from that tutorial, not a real insurer's policyholder data.
